@@ -1,0 +1,164 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Treson Soquena: Form</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kaushan+Script&family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<style>
+	* {
+		margin: 0;
+		padding: 0;
+	} @font-face {
+		font-family: Gill Sans;
+	} body {
+		background:#FBFBFB;
+	} #page {
+		width: 1224px;
+		height: 600px;
+		margin: 24px auto;
+		display: flex;
+		justify-content: center;
+	} .h1a {
+		text-align: center;
+		font: 18pt/1.4em 'Outfit';
+		font-weight: 800;
+		margin: 12px auto;
+		color: #1A5540;
+	}.h1b {
+		text-align: center;
+		font: 24pt/0.8em 'Outfit';
+		font-weight: 700;
+		margin: 12px auto;
+		color: #1A5540;
+	} .container {
+		display: inline-flex;
+	} .form1 {
+		width: 200px;
+		min-height: 400px;
+		background: #50E0A4;
+		margin: 24px;
+		padding: 24px 24px 24px 24px;
+		border: 5px solid #64D0A6;
+		border-radius: 12px;
+	} .form2 {
+		width: 400px;
+		min-height: 400px;
+		background: #50E0A4;
+		margin: 24px;
+		padding: 24px 24px 24px 24px;
+		border: 5px solid #64D0A6;
+		border-radius: 12px;
+	} select {
+		margin:5px 0px 5px 24px;
+	} .other {
+		margin:5px 0px 5px 24px;
+		width: 90%
+	} input[type="text"] {
+		margin: 12px 0px 0px 0px;
+		font: 12pt
+	} label {
+		font: 12pt/1.6em Ubuntu;
+		color: #1A5540;
+	} legend {
+		font: 14pt/1.6em Ubuntu;
+		color: #1A5540;
+		margin-right: 12px;
+	} input[type="submit"] {
+		font: 12pt/1.6em Ubuntu;
+		color: #1A5540;
+		margin-right: 12px;
+	} .comments {
+		width: 98%
+	} ul {
+		width: 100%;
+		margin-top: -4px;
+		float: left;
+		margin: auto;
+		padding: 10px 0.5;
+	} li {
+		font: 36pt/1.8em 'Outfit';
+		list-style: none;
+		float: left;
+		width: 25%;
+		height: 20%;
+		text-align: center;
+		background:#89D3A2
+	} h2 {
+		font: 60pt/2em 'Bebas Neue';
+		text-align: center;
+		background: -webkit-linear-gradient(#D9F2DC, #11634C);
+ 		 -webkit-background-clip: text;
+		  -webkit-text-fill-color: transparent;
+		margin: 24px
+	} #banner {
+		width: 100% ;
+		height: 25%;
+		position: absolute;
+		color:#11634C
+		
+</style>
+</head>
+
+<body>
+	<ul>
+		<a href="home.html"><li>Home</li></a>
+		<a href="gallery.html"><li>Gallery</li></a>
+		<a href="records.html"><li>Records</li></a>
+		<a href="contact.html"><li>Contacts</li></a>
+	</ul>
+	<h2>Contact Me</h2>
+	<div id="page">
+	<div class="container">
+	<div class="div1">
+		<form class= "form1" action="#" method="post">
+		<h1 class="h1a">How to Contact:</h1>
+		<input type="text"/> <br/>
+		<label>First Name</label> <br/>
+		<input type="text"/> <br/>
+		<label>Last Name</label> <br/> <br/>
+		<input type="text"/> <br/>
+		<label>Email</label> <br/> <br/>
+		<fieldset>
+		<legend>System</legend>
+		<input type="radio" name="os" />
+		<label>Mac OS</label> <br/>
+		<input type="radio" name="os" />
+		<label>Windows</label> <br/>
+		<input type="radio" name="os" />
+		<label>UNIX</label> <br/>
+		</fieldset>
+		</form>
+	</div>
+	<div class="div2">
+		<form class= "form2" action="#" method="post">
+		<h1 class="h1b"> Requests </h1>
+		<fieldset>
+		<legend>Services</legend>
+		<input type="checkbox"> <label>Design Commission</label> <br/>
+		<select>
+			<option>2D Digital Art</option>
+			<option>3D Art</option>
+			<option>Web Design</option>
+			<option>Sketches/Concept</option>
+			<option>Animation</option>
+		</select> <br/>
+		<input type="checkbox"> <label>Business Information</label> <br/>
+		<input type="checkbox"> <label> Portfolio Gallery </label>  <br/>
+		<input type="checkbox"> <label> Other: </label> <br/>
+		<textarea class="other"></textarea>
+		</fieldset> <br/>
+			
+		<fieldset>
+		<legend>Additional Comments:</legend>
+		<textarea class="comments"></textarea> <br/>
+		</fieldset> <br/>
+			
+		<input type="submit">
+
+		</form>
+		</div>
+	</div>
+	</div>
+	<img id="banner" src="Portfolio Banner.jpg"/>
+</body>
+</html>
